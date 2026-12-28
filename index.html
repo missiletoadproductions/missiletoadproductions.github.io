@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MissileToad Productions: puzzle games for Android</title>
 <meta name="description" content="Virgo Sudoku and MissileToad's Galactic Mission, puzzle games for Android from MissileToad Productions.">
-<meta name="theme-color" content="#ffc52e">
+<meta name="theme-color" content="#0b0a24">
 <link rel="canonical" href="https://missiletoadproductions.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="MissileToad Productions: puzzle games for Android">
@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body class="home">
 <div class="hero">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top wrap">
@@ -28,10 +28,10 @@
     <h1 id="main">Puzzle games, piloted by a toad</h1>
     <p>MissileToad Productions makes puzzle games for Android phones. One is ready to play now, and the next is on the launch pad.</p>
     <button class="toad" type="button" title="Launch the MissileToad">
-      <svg viewBox="0 0 628 628" aria-hidden="true"><g transform="translate(118 492) rotate(-23)">
-        <rect x="-3000" y="-66" width="3000" height="34" fill="#c8152c"/><rect x="-3000" y="-32" width="3000" height="34" fill="#f0802a"/><rect x="-3000" y="2" width="3000" height="34" fill="#fff1d0"/><rect x="-3000" y="36" width="3000" height="30" fill="#1a1f63"/>
-      </g></svg>
-      <img class="ship" src="images/missiletoad.webp" width="628" height="629" alt="The MissileToad, a green toad sitting on a red and blue toy rocket">
+      <span class="ship">
+        <span class="flame" aria-hidden="true"><i></i><i></i><i></i><b></b><b></b><b></b></span>
+        <img src="images/missiletoad.webp" width="628" height="629" alt="The MissileToad, a green toad sitting on a red and blue toy rocket">
+      </span>
     </button>
   </div>
 </div>
@@ -66,7 +66,7 @@
 </section>
 </main>
 <script>
-// Tap the toad: he flies off along his exhaust and comes back round
+// Tap the toad: he flies off on his rocket flame and comes back round
 (() => {
   const b = document.querySelector('.toad'), s = b.querySelector('.ship');
   let busy = false;
@@ -87,7 +87,7 @@
     <a href="https://www.facebook.com/YOURPAGE">Facebook</a> -->
     <a href="privacy-policy.html">Virgo Sudoku privacy</a>
     <a href="galactic-mission-privacy.html">Galactic Mission privacy</a>
-    <small>Google Play is a trademark of Google LLC. Background photography in Virgo Sudoku comes from NASA's Image and Video Library. NASA does not endorse this app.</small>
+    <small>Google Play is a trademark of Google LLC. The galaxy on this page is Messier 81, from NASA's Image and Video Library. Credit: NASA/JPL-Caltech/ESA/Harvard-Smithsonian CfA. Background photography in Virgo Sudoku also comes from the library. NASA does not endorse this site or this app.</small>
   </div>
 </footer>
 </body>
